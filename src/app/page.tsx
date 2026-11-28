@@ -21,13 +21,11 @@ import {
   Container,
   Section,
   PillBadge,
-  PrimaryButton,
-  SecondaryButton,
   CtaBanner,
 } from "@/components/ui/SectionPrimitives";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
+import { GrowWhatsIllustratedHero } from "@/components/ui/growwhats-illustrated-hero";
 import {
-  HeroDashboardVisual,
   EmailBuilderVisual,
   WhatsAppCampaignVisual,
   AutomationWorkflowVisual,
@@ -85,53 +83,8 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* 1. Hero Section — Tightened for Above-the-Fold Dashboard Visibility */}
-      <Section
-        surface="white"
-        className="pt-8 pb-12 sm:pt-10 sm:pb-14 border-b border-[#EAF0F4]"
-      >
-        <Container>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            <div className="lg:col-span-6 space-y-5">
-              <PillBadge>
-                <Sparkles className="w-3.5 h-3.5 text-[#FF7A59]" />
-                AI-Powered Email &amp; WhatsApp Marketing
-              </PillBadge>
-              <h1 className="text-3xl sm:text-5xl lg:text-[50px] font-extrabold leading-[1.08] text-[#2E475D]">
-                Turn Every Conversation{" "}
-                <span className="text-[#FF7A59]">Into Growth.</span>
-              </h1>
-              <p className="text-base sm:text-lg text-[#516F90] leading-relaxed max-w-xl">
-                Send an email first, and automatically trigger a WhatsApp
-                follow-up only for unopened or high-intent contacts—protecting
-                your Meta WhatsApp budget while maximizing conversions.
-              </p>
-              <div className="flex flex-wrap items-center gap-3.5 pt-1">
-                <PrimaryButton href="/start-free">
-                  Start Free
-                  <ArrowRight className="w-4 h-4" />
-                </PrimaryButton>
-                <SecondaryButton href="#platform-overview">
-                  Explore the Platform
-                </SecondaryButton>
-              </div>
-              <p className="text-xs sm:text-sm text-[#516F90] flex flex-wrap items-center gap-x-4 gap-y-1">
-                <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#00BDA5]" />
-                  No credit card required
-                </span>
-                <span className="inline-flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#00BDA5]" />
-                  Official WhatsApp Cloud API ready
-                </span>
-              </p>
-            </div>
-            <div className="lg:col-span-6">
-              <HeroDashboardVisual />
-            </div>
-          </div>
-        </Container>
-      </Section>
+      {/* 1. Illustrated Animated GrowWhats Hero */}
+      <GrowWhatsIllustratedHero />
 
       {/* 2. Compact Trust & Outcomes Strip */}
       <Section surface="muted" className="py-8 sm:py-10 border-b border-[#EAF0F4]">
