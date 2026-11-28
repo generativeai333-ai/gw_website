@@ -34,6 +34,7 @@ import {
   AiAssistantVisual,
   AnalyticsDashboardVisual,
 } from "@/components/visuals/ProductVisuals";
+import { AiSalesProChatVisual } from "@/components/visuals/AiSalesProChatVisual";
 
 export const metadata: Metadata = {
   title: "GrowWhats | AI Email & WhatsApp Marketing Platform",
@@ -366,8 +367,52 @@ export default function HomePage() {
         </Container>
       </Section>
 
-      {/* 9. Marketing Analytics */}
+      {/* 9. AI Sales Pro on WhatsApp (Animated Chat Preview) */}
       <Section surface="muted">
+        <Container>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-6 space-y-5">
+              <PillBadge>
+                <MessageCircle className="w-3.5 h-3.5 text-[#FF7A59]" />
+                AI Sales Pro on WhatsApp
+              </PillBadge>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2E475D]">
+                Answer Inquiries &amp; Share Offers Automatically on WhatsApp
+              </h2>
+              <p className="text-base text-[#516F90] leading-relaxed">
+                When a lead replies to your campaign or clicks from an ad, AI
+                Sales Pro engages them inside Meta&apos;s 24-hour customer
+                service window—answering common questions, sharing plan or
+                product summaries, and handing off qualified leads to your team.
+              </p>
+              <ul className="space-y-2.5 text-sm text-[#2E475D]">
+                {[
+                  "Responds inside the 24-hour WhatsApp service window",
+                  "Shares approved product, pricing & brochure cards",
+                  "Syncs lead context directly to your GrowWhats contact profile",
+                ].map((point) => (
+                  <li key={point} className="flex items-center gap-2 font-medium">
+                    <CheckCircle2 className="w-4 h-4 text-[#00BDA5] shrink-0" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href="/ai-marketing-assistant"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#FF7A59] hover:text-[#E86647]"
+              >
+                Explore AI Capabilities <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+            <div className="lg:col-span-6">
+              <AiSalesProChatVisual />
+            </div>
+          </div>
+        </Container>
+      </Section>
+
+      {/* 10. Marketing Analytics */}
+      <Section surface="white">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-5">

@@ -8,6 +8,7 @@ import {
   CtaBanner,
 } from "@/components/ui/SectionPrimitives";
 import { AiAssistantVisual } from "@/components/visuals/ProductVisuals";
+import { AiSalesProChatVisual } from "@/components/visuals/AiSalesProChatVisual";
 
 export const metadata: Metadata = {
   title: "AI Marketing Assistant",
@@ -95,8 +96,31 @@ export default function AiMarketingAssistantPage() {
         </Container>
       </Section>
 
-      {/* Future Roadmap Clearly Distinguished */}
+      {/* AI Sales Pro Animated Showcase */}
       <Section surface="white">
+        <Container>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-6 space-y-5">
+              <PillBadge>AI Sales Pro</PillBadge>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2E475D]">
+                AI Sales Pro for Inbound WhatsApp Conversations
+              </h2>
+              <p className="text-base text-[#516F90] leading-relaxed">
+                Pair outbound Email &amp; WhatsApp campaigns with responsive
+                inbound chat handling inside Meta&apos;s 24-hour customer
+                service window—answering product questions and sharing pricing
+                summaries automatically.
+              </p>
+            </div>
+            <div className="lg:col-span-6">
+              <AiSalesProChatVisual />
+            </div>
+          </div>
+        </Container>
+      </Section>
+
+      {/* Future Roadmap Clearly Distinguished */}
+      <Section surface="muted">
         <Container>
           <div className="rounded-2xl border border-[#EAF0F4] bg-[#F5F7F9] p-8 sm:p-10 space-y-4">
             <PillBadge variant="neutral">Future Product Roadmap — Planned</PillBadge>
