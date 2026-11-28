@@ -6,6 +6,8 @@ import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
 import {
+  APP_LOGIN_URL,
+  APP_SIGNUP_URL,
   PRODUCT_NAV,
   SOLUTIONS_NAV,
   RESOURCES_NAV,
@@ -128,18 +130,18 @@ export function Navbar() {
 
         {/* Right Utility Actions */}
         <div className="hidden lg:flex items-center gap-3">
-          <Link
-            href="/signin"
+          <a
+            href={APP_LOGIN_URL}
             className="px-3.5 py-2 text-sm font-semibold text-[#2E475D] hover:text-[#FF7A59] transition-colors"
           >
             Sign In
-          </Link>
-          <Link
-            href="/start-free"
+          </a>
+          <a
+            href={APP_SIGNUP_URL}
             className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-white bg-[#FF7A59] hover:bg-[#E86647] rounded-lg transition-colors shadow-xs"
           >
             Start Free
-          </Link>
+          </a>
         </div>
 
         {/* Mobile Menu Toggle */}
@@ -220,20 +222,20 @@ export function Navbar() {
           </Link>
 
           <div className="pt-3 flex flex-col gap-2.5">
-            <Link
-              href="/signin"
+            <a
+              href={APP_LOGIN_URL}
               onClick={() => setMobileOpen(false)}
               className="w-full text-center py-2.5 text-sm font-semibold text-[#2E475D] border border-[#EAF0F4] rounded-lg"
             >
               Sign In
-            </Link>
-            <Link
-              href="/start-free"
+            </a>
+            <a
+              href={APP_SIGNUP_URL}
               onClick={() => setMobileOpen(false)}
               className="w-full text-center py-2.5 text-sm font-semibold text-white bg-[#FF7A59] rounded-lg"
             >
               Start Free
-            </Link>
+            </a>
           </div>
         </div>
       )}

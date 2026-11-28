@@ -22,7 +22,7 @@ export default function AboutPage() {
         title="Helping Growing Businesses"
         highlight="Connect Smarter."
         description="We are building an approachable, AI-powered marketing platform where Email and WhatsApp work together seamlessly—without enterprise complexity."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Contact Us", href: "/contact" }}
       />
 

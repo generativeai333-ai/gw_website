@@ -43,7 +43,7 @@ export default function PricingPage() {
         title="Transparent Pricing That"
         highlight="Scales With Your Growth."
         description="Start free with Email and AI tools, then unlock official WhatsApp Business Platform campaigns and visual cross-channel automation without enterprise paywalls."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Contact Sales", href: "/contact" }}
       />
 

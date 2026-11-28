@@ -20,8 +20,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/blog",
     "/about",
     "/contact",
-    "/start-free",
-    "/signin",
     "/privacy-policy",
     "/terms-of-service",
   ];

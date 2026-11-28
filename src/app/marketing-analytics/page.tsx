@@ -23,7 +23,7 @@ export default function MarketingAnalyticsPage() {
         title="Clear Insights Across"
         highlight="Every Campaign."
         description="See how your Email and WhatsApp campaigns perform side-by-side—without exporting spreadsheets from disconnected tools."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "View Pricing", href: "/pricing" }}
         visual={<AnalyticsDashboardVisual />}
       />

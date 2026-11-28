@@ -105,7 +105,7 @@ export function PageHero({
   title,
   highlight,
   description,
-  primaryCta = { label: "Start Free", href: "/start-free" },
+  primaryCta = { label: "Start Free", href: "https://app.growwhats.com/signup" },
   secondaryCta,
   visual,
 }: {
@@ -157,7 +157,7 @@ export function CtaBanner({
   title = "Ready to Turn Every Conversation Into Growth?",
   description = "Start creating connected Email and WhatsApp campaigns with intelligent AI assistance—no credit card required.",
   primaryLabel = "Start Free",
-  primaryHref = "/start-free",
+  primaryHref = "https://app.growwhats.com/signup",
   secondaryLabel = "Talk to Our Team",
   secondaryHref = "/contact",
 }: {

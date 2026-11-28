@@ -63,7 +63,7 @@ export default function SolutionsPage() {
         title="Built for Businesses That Grow"
         highlight="Through Conversation."
         description="Whether you sell products online, enroll students, or manage client retainers, GrowWhats adapts to how your customers actually communicate."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Explore Pricing", href: "/pricing" }}
       />
 

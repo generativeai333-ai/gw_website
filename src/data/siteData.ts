@@ -1,3 +1,6 @@
+export const APP_LOGIN_URL = "https://app.growwhats.com/login";
+export const APP_SIGNUP_URL = "https://app.growwhats.com/signup";
+
 export interface NavDropdownItem {
   label: string;
   href: string;
@@ -112,7 +115,7 @@ export const PRICING_TIERS: PricingTier[] = [
       "SPF/DKIM domain authentication guide",
     ],
     ctaLabel: "Start Free",
-    ctaHref: "/start-free?plan=free",
+    ctaHref: `${APP_SIGNUP_URL}?plan=free`,
   },
   {
     name: "Starter",
@@ -131,7 +134,7 @@ export const PRICING_TIERS: PricingTier[] = [
       "AI email copy & subject line suggestions",
     ],
     ctaLabel: "Choose Starter",
-    ctaHref: "/start-free?plan=starter",
+    ctaHref: `${APP_SIGNUP_URL}?plan=starter`,
   },
   {
     name: "Growth",
@@ -153,7 +156,7 @@ export const PRICING_TIERS: PricingTier[] = [
       "Unified Email & WhatsApp analytics",
     ],
     ctaLabel: "Start Free Trial",
-    ctaHref: "/start-free?plan=growth",
+    ctaHref: `${APP_SIGNUP_URL}?plan=growth`,
   },
   {
     name: "Business",

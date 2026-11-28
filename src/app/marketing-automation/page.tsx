@@ -37,7 +37,7 @@ export default function MarketingAutomationPage() {
         title="Automate Every Step Across"
         highlight="Email and WhatsApp."
         description="Design customer journeys with triggers, conditional splits, wait timers, and cross-channel actions—so every lead and customer gets the right message at the right moment."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Explore Pricing", href: "/pricing" }}
         visual={<AutomationWorkflowVisual />}
       />

@@ -24,7 +24,7 @@ export default function ResourcesPage() {
         highlight="Grow Smarter."
         description="Practical playbooks, compliance checklists, and campaign templates for Email Marketing, official WhatsApp Business Platform messaging, and automation."
         primaryCta={{ label: "Read the Blog", href: "/resources/blog" }}
-        secondaryCta={{ label: "Start Free", href: "/start-free" }}
+        secondaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
       />
 
       <Section surface="muted">

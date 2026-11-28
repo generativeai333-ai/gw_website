@@ -907,10 +907,10 @@ export function GrowWhatsCrowdHero() {
           message and turning replies into conversions.
         </p>
         <div className="ctas">
-          <Link href="/start-free" className="btn pri">
+          <a href="https://app.growwhats.com/signup" className="btn pri">
             Start Free
             <ArrowRight className="w-4 h-4" />
-          </Link>
+          </a>
           <Link href="#platform-overview" className="btn">
             Explore the Platform
           </Link>

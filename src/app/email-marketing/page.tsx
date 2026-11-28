@@ -51,7 +51,7 @@ export default function EmailMarketingPage() {
         title="Email Marketing Built to"
         highlight="Convert and Retain."
         description="Design responsive email campaigns, organize contacts with smart segmentation, write copy faster with AI, and connect inbox engagement directly to WhatsApp automation."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "View Pricing", href: "/pricing" }}
         visual={<EmailBuilderVisual />}
       />

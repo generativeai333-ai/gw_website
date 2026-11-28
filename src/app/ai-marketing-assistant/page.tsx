@@ -25,7 +25,7 @@ export default function AiMarketingAssistantPage() {
         title="Your AI Partner for"
         highlight="Smarter Campaigns."
         description="Go from campaign idea to ready-to-review Email and WhatsApp copy in seconds—with practical AI built directly into your GrowWhats workflow."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Explore Analytics", href: "/marketing-analytics" }}
         visual={<AiAssistantVisual />}
       />

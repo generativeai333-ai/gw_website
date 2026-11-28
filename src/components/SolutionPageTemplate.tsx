@@ -29,7 +29,7 @@ export function SolutionPageTemplate({ config }: { config: SolutionConfig }) {
         title={config.title}
         highlight={config.highlight}
         description={config.description}
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "View Pricing", href: "/pricing" }}
       />
 

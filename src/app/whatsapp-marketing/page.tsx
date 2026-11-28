@@ -51,7 +51,7 @@ export default function WhatsAppMarketingPage() {
         title="Reach Customers Where"
         highlight="They Read First."
         description="Launch policy-compliant WhatsApp template campaigns, segment opted-in audiences, schedule broadcasts, and connect WhatsApp directly with your Email workflows."
-        primaryCta={{ label: "Start Free", href: "/start-free" }}
+        primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "View Pricing", href: "/pricing" }}
         visual={<WhatsAppCampaignVisual />}
       />
