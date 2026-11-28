@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --gw-coral: #FF7A59;
+  --gw-coral-hover: #E86647;
+  --gw-coral-tint: #FCECE7;
+  --gw-navy: #2E475D;
+  --gw-navy-dark: #1F3242;
+  --gw-navy-muted: #516F90;
+  --gw-bg: #FFFFFF;
+  --gw-surface: #F5F7F9;
+  --gw-border: #EAF0F4;
+  --gw-teal: #00BDA5;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--gw-bg);
+  --color-foreground: var(--gw-navy);
+  --color-coral: var(--gw-coral);
+  --color-coral-hover: var(--gw-coral-hover);
+  --color-coral-tint: var(--gw-coral-tint);
+  --color-navy: var(--gw-navy);
+  --color-navy-dark: var(--gw-navy-dark);
+  --color-navy-muted: var(--gw-navy-muted);
+  --color-surface: var(--gw-surface);
+  --color-border-subtle: var(--gw-border);
+  --color-teal: var(--gw-teal);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--gw-bg);
+  color: var(--gw-navy);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  color: var(--gw-navy);
+  letter-spacing: -0.02em;
 }
