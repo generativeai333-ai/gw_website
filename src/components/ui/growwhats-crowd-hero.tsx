@@ -888,23 +888,25 @@ export function GrowWhatsCrowdHero() {
       <div className="hero">
         <span className="kick">
           <Sparkles className="w-3.5 h-3.5 text-[#FF7A59]" />
-          AI-Powered Email &amp; WhatsApp Marketing
+          AI-POWERED EMAIL &amp; WHATSAPP MARKETING
         </span>
         <h1>
           <span className="ph p1">
-            <span className="w">Turn</span> <span className="w">Every</span>{" "}
-            <span className="w">Conversation</span>
+            <span className="w">Turn</span> <span className="w">Leads</span>{" "}
+            <span className="w">Into</span>{" "}
+            <span className="w">Customers—</span>
           </span>{" "}
           <span className="ph p2">
             <em>
-              <span className="w">Into</span> <span className="w">Growth.</span>
+              <span className="w">and</span> <span className="w">Repeat</span>{" "}
+              <span className="w">Buyers.</span>
             </em>
           </span>
         </h1>
         <p className="lead">
-          Unite Email and WhatsApp in one workspace. Use configurable
-          automation rules to decide when a follow-up makes sense, while AI
-          helps you create and manage campaigns faster.
+          Start with email. Automatically follow up on WhatsApp when opted-in
+          contacts haven&apos;t engaged or show high intent. Let AI help craft
+          campaigns, automate journeys, and keep customers coming back.
         </p>
         <div className="ctas">
           <a href="https://app.growwhats.com/signup" className="btn pri">
