@@ -21,10 +21,10 @@ export default function AiMarketingAssistantPage() {
   return (
     <>
       <PageHero
-        badge="AI Marketing Assistant"
-        title="Your AI Partner for"
-        highlight="Smarter Campaigns."
-        description="Go from campaign idea to ready-to-review Email and WhatsApp copy in seconds—with practical AI built directly into your GrowWhats workflow."
+        badge="AI Marketing Assistant — Available Now"
+        title="Your AI Assistant for"
+        highlight="Everyday Marketing."
+        description="Go from campaign idea to ready-to-review Email and WhatsApp drafts in seconds—with practical AI built directly into your GrowWhats workflow."
         primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Explore Analytics", href: "/marketing-analytics" }}
         visual={<AiAssistantVisual />}
@@ -101,15 +101,18 @@ export default function AiMarketingAssistantPage() {
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-5">
-              <PillBadge>AI Sales Pro</PillBadge>
+              <div className="flex flex-wrap items-center gap-2">
+                <PillBadge>AI Sales Pro</PillBadge>
+                <PillBadge variant="neutral">Coming Soon — Under Development</PillBadge>
+              </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#2E475D]">
                 AI Sales Pro for Inbound WhatsApp Conversations
               </h2>
               <p className="text-base text-[#516F90] leading-relaxed">
-                Pair outbound Email &amp; WhatsApp campaigns with responsive
-                inbound chat handling inside Meta&apos;s 24-hour customer
-                service window—answering product questions and sharing pricing
-                summaries automatically.
+                Currently under development: AI Sales Pro is designed to handle
+                inbound WhatsApp replies inside Meta&apos;s 24-hour customer
+                service window—answering common product questions and sharing
+                pricing summaries automatically before handing off to your team.
               </p>
             </div>
             <div className="lg:col-span-6">

@@ -63,7 +63,7 @@ export default function MarketingAutomationPage() {
               {
                 icon: Split,
                 title: "Conditions",
-                desc: "Branch paths by email open/click status, WhatsApp opt-in, or contact tags.",
+                desc: "Branch paths by email link clicks, customer replies, campaign engagement, journey status, WhatsApp opt-in, or configured business rules.",
               },
               {
                 icon: Clock,

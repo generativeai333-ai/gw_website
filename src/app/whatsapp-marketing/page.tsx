@@ -88,7 +88,7 @@ export default function WhatsAppMarketingPage() {
               {
                 icon: GitBranch,
                 title: "Connected Automation",
-                desc: "Trigger WhatsApp templates from form submissions, cart abandonments, or unopened emails.",
+                desc: "Trigger relevant WhatsApp follow-ups using configurable customer engagement signals, journey status, and automation rules.",
               },
               {
                 icon: Sparkles,

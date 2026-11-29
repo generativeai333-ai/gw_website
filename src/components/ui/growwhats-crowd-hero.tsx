@@ -902,9 +902,9 @@ export function GrowWhatsCrowdHero() {
           </span>
         </h1>
         <p className="lead">
-          Send an email first, and automatically trigger a WhatsApp follow-up
-          only for unopened or high-intent contacts—with AI crafting every
-          message and turning replies into conversions.
+          Unite Email and WhatsApp in one workspace. Use configurable
+          automation rules to decide when a follow-up makes sense, while AI
+          helps you create and manage campaigns faster.
         </p>
         <div className="ctas">
           <a href="https://app.growwhats.com/signup" className="btn pri">
@@ -912,7 +912,7 @@ export function GrowWhatsCrowdHero() {
             <ArrowRight className="w-4 h-4" />
           </a>
           <Link href="#platform-overview" className="btn">
-            Explore the Platform
+            See How It Works
           </Link>
         </div>
         <div className="trust">

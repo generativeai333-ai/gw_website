@@ -35,32 +35,47 @@ import {
 import { AiSalesProChatVisual } from "@/components/visuals/AiSalesProChatVisual";
 
 export const metadata: Metadata = {
-  title: "GrowWhats | AI Email & WhatsApp Marketing Platform",
+  title: "GrowWhats | AI-Powered Email & WhatsApp Marketing Platform",
   description:
-    "Send an email first, and automatically trigger a WhatsApp follow-up only for unopened or high-intent contacts. Protect Meta WhatsApp budgets while maximizing conversions.",
+    "AI-Powered Email & WhatsApp Marketing Platform. Coordinate Email and WhatsApp campaigns from one customer profile with configurable automation rules and AI assistance.",
   alternates: { canonical: "https://growwhats.com" },
 };
 
 const HOME_FAQS = [
   {
-    question: "What makes GrowWhats different from email-only or WhatsApp-only tools?",
+    question: "What makes GrowWhats different?",
     answer:
-      "GrowWhats treats Email and WhatsApp as co-equal channels inside one unified contact database and visual workflow builder. You can send an email first and trigger a WhatsApp follow-up only for unopened or high-intent contacts—without paying for enterprise tiers.",
+      "GrowWhats brings Email Marketing Software, WhatsApp Marketing Software, visual automation, and an AI Marketing Assistant into one unified workspace—so lean teams do not have to manage disconnected contact lists or stitch together separate tools.",
+  },
+  {
+    question: "How do Email and WhatsApp work together?",
+    answer:
+      "Email and WhatsApp share a single customer profile and automation canvas. You can run regular campaigns and nurturing over Email, and trigger relevant WhatsApp follow-ups using configurable customer engagement signals—such as email link clicks, customer replies, campaign engagement, journey status, or custom business rules.",
   },
   {
     question: "Does GrowWhats use the official WhatsApp Business Platform?",
     answer:
-      "Yes. GrowWhats is designed exclusively for the official WhatsApp Business Platform (Meta Cloud API) using pre-approved message templates, explicit customer opt-in, and Meta's 24-hour customer service window.",
+      "Yes. GrowWhats is built exclusively for the official WhatsApp Business Platform (Meta Cloud API) using Meta-approved message templates, explicit customer opt-in consent, and Meta's 24-hour customer service window.",
   },
   {
-    question: "Are Meta WhatsApp messaging fees included?",
+    question: "How are Meta messaging fees charged?",
     answer:
-      "No. Meta conversation and per-message charges are billed directly at actuals with zero markup from GrowWhats. Rates are set by Meta based on message category (Marketing, Utility, Authentication, or Service) and recipient country, while inbound user replies and 1,000 monthly Service messages remain free under Meta's policy.",
+      "Meta WhatsApp messaging charges are separate from GrowWhats subscription plans. Meta bills per delivered message based on message category (Marketing, Utility, Authentication, or Service) and recipient country, while inbound user replies and 1,000 monthly Service messages are covered under Meta's standard policy.",
   },
   {
     question: "Can I start for free?",
     answer:
-      "Yes. You can start on our proposed Free tier to explore the email builder, unified contact management, and AI Marketing Assistant with no credit card required.",
+      "Yes. You can create an account on our indicative Free tier at app.growwhats.com/signup to explore the email builder, unified contact management, and starter AI Marketing Assistant tools with no credit card required.",
+  },
+  {
+    question: "What AI capabilities are currently available?",
+    answer:
+      "The AI Marketing Assistant is available for generating campaign ideas, email subject lines and body copy, WhatsApp message drafts, content personalization, audience suggestions, and campaign performance summaries. AI Sales Pro is currently under development (Coming Soon), and the autonomous AI Marketing Strategy Agent is on our future roadmap.",
+  },
+  {
+    question: "Which integrations are available?",
+    answer:
+      "GrowWhats supports REST APIs and webhooks for syncing contacts, storefront events, and payment or CRM triggers. Native one-click connectors for Shopify, WooCommerce, Zoho CRM, Razorpay, and LeadSquared are on our planned integration roadmap.",
   },
 ];
 
@@ -92,16 +107,16 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
               {
-                metric: "Up to 98%",
-                label: "WhatsApp open rates on high-intent follow-ups",
+                metric: "2 Connected Channels",
+                label: "Coordinate Email and WhatsApp campaigns from one customer profile.",
               },
               {
                 metric: "1 Unified Contact List",
-                label: "No CSV syncing across separate email & chat tools",
+                label: "No CSV syncing across separate email & chat tools.",
               },
               {
-                metric: "Zero Enterprise Paywalls",
-                label: "Official WhatsApp Cloud API access from day one",
+                metric: "Transparent Pricing",
+                label: "Choose a plan that fits your marketing needs, with Meta WhatsApp usage charges shown separately.",
               },
             ].map((item) => (
               <div
@@ -182,11 +197,13 @@ export default function HomePage() {
               Reserve Paid WhatsApp Messages for High-Intent Moments
             </h2>
             <p className="text-base text-[#516F90] leading-relaxed max-w-2xl mx-auto">
-              Email excels at rich storytelling and low-cost nurturing. WhatsApp
-              excels at urgent, high-intent conversions. With GrowWhats, send an
-              email first—and automatically trigger a WhatsApp follow-up only for
-              unopened or high-intent contacts, protecting your Meta WhatsApp
-              messaging budget.
+              Email is ideal for regular campaigns, product announcements, and
+              customer nurturing. WhatsApp is built for relevant, timely
+              customer interactions. GrowWhats connects both channels through
+              shared customer profiles and automation—letting you configure when
+              a WhatsApp follow-up should be sent using engagement signals and
+              business rules so you avoid unnecessary broadcasts and manage
+              messaging expenditure.
             </p>
           </div>
         </Container>
@@ -301,13 +318,14 @@ export default function HomePage() {
                 AI Marketing Assistant
               </PillBadge>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2E475D]">
-                Write Better Campaigns Faster With Your AI Assistant
+                Your AI Assistant for Everyday Marketing
               </h2>
               <p className="text-base text-[#516F90] leading-relaxed">
-                Overcome blank-page syndrome. Generate email subject lines, body
-                copy, and policy-aware WhatsApp templates tailored to your
-                campaign goal—plus get audience segmentation ideas and clear
-                performance summaries.
+                Move from blank page to ready-to-review campaigns faster.
+                Generate campaign ideas, email subject lines and copy, WhatsApp
+                message drafts, content personalization, audience suggestions,
+                and campaign performance summaries—while keeping your team in
+                full control.
               </p>
               <Link
                 href="/ai-marketing-assistant"
@@ -325,24 +343,28 @@ export default function HomePage() {
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-5">
-              <PillBadge>
-                <MessageCircle className="w-3.5 h-3.5 text-[#FF7A59]" />
-                AI Sales Pro on WhatsApp
-              </PillBadge>
+              <div className="flex flex-wrap items-center gap-2">
+                <PillBadge>
+                  <MessageCircle className="w-3.5 h-3.5 text-[#FF7A59]" />
+                  AI Sales Pro on WhatsApp
+                </PillBadge>
+                <PillBadge variant="neutral">Coming Soon — Under Development</PillBadge>
+              </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2E475D]">
-                Answer Inquiries &amp; Share Offers Automatically on WhatsApp
+                Automated Inbound Inquiry Handling on WhatsApp
               </h2>
               <p className="text-base text-[#516F90] leading-relaxed">
-                When a lead replies to your campaign or clicks from an ad, AI
-                Sales Pro engages them inside Meta&apos;s 24-hour customer
-                service window—answering common questions, sharing plan or
-                product summaries, and handing off qualified leads to your team.
+                Currently in development: AI Sales Pro is designed to engage
+                leads inside Meta&apos;s 24-hour customer service window when
+                they reply to a campaign—answering common product questions,
+                sharing offer summaries, and handing off qualified conversations
+                to your team.
               </p>
               <ul className="space-y-2.5 text-sm text-[#2E475D]">
                 {[
-                  "Responds inside the 24-hour WhatsApp service window",
-                  "Shares approved product, pricing & brochure cards",
-                  "Syncs lead context directly to your GrowWhats contact profile",
+                  "Planned for Meta's 24-hour WhatsApp service window",
+                  "Designed to share approved product & pricing summaries",
+                  "Will sync lead context directly to your GrowWhats profile",
                 ].map((point) => (
                   <li key={point} className="flex items-center gap-2 font-medium">
                     <CheckCircle2 className="w-4 h-4 text-[#00BDA5] shrink-0" />
@@ -401,11 +423,12 @@ export default function HomePage() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
             <div className="max-w-2xl space-y-3">
               <h2 className="text-2xl sm:text-4xl font-extrabold text-[#2E475D]">
-                Built for High-Growth Teams Across Industries
+                Built for E-commerce, D2C &amp; Growth-Focused Teams
               </h2>
               <p className="text-base text-[#516F90]">
-                Tailored Email and WhatsApp playbooks for Indian and global
-                B2B, D2C, and service teams.
+                Designed primarily for E-commerce and D2C brands—with adaptable
+                Email and WhatsApp playbooks for education, agencies, small
+                businesses, and professional services.
               </p>
             </div>
             <Link
@@ -419,8 +442,9 @@ export default function HomePage() {
             {[
               {
                 icon: ShoppingBag,
+                badge: "Primary Focus",
                 title: "E-commerce & D2C",
-                desc: "Recover abandoned carts, confirm COD/prepaid orders, and drive repeat purchases.",
+                desc: "Run abandoned cart follow-ups, product launches, order updates, repeat purchase campaigns, and customer re-engagement.",
                 href: "/solutions/ecommerce",
               },
               {
@@ -447,11 +471,20 @@ export default function HomePage() {
                 <Link
                   key={sol.title}
                   href={sol.href}
-                  className="group rounded-2xl border border-[#EAF0F4] bg-white p-6 hover:border-[#FF7A59]/50 hover:shadow-xs transition-all flex flex-col justify-between space-y-4"
+                  className={`group rounded-2xl border bg-white p-6 hover:border-[#FF7A59]/50 hover:shadow-xs transition-all flex flex-col justify-between space-y-4 ${
+                    sol.badge ? "border-[#FF7A59]/40" : "border-[#EAF0F4]"
+                  }`}
                 >
                   <div className="space-y-3">
-                    <div className="w-10 h-10 rounded-xl bg-[#FCECE7] text-[#FF7A59] flex items-center justify-center">
-                      <Icon className="w-5 h-5" />
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="w-10 h-10 rounded-xl bg-[#FCECE7] text-[#FF7A59] flex items-center justify-center">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      {sol.badge && (
+                        <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#FCECE7] text-[#FF7A59]">
+                          {sol.badge}
+                        </span>
+                      )}
                     </div>
                     <h3 className="text-lg font-bold text-[#2E475D] group-hover:text-[#FF7A59] transition-colors">
                       {sol.title}
@@ -491,8 +524,8 @@ export default function HomePage() {
               },
               {
                 step: "02",
-                title: "Import Contacts or Sync Your Store/CRM",
-                desc: "Bring in opted-in contacts or sync live leads and orders from Shopify, WooCommerce, Zoho CRM, Razorpay, or LeadSquared.",
+                title: "Import Contacts or Connect via API & Webhooks",
+                desc: "Upload opted-in contacts via CSV or sync storefront, payment, and CRM events cleanly through REST APIs and webhooks.",
               },
               {
                 step: "03",
@@ -526,29 +559,41 @@ export default function HomePage() {
                 <Webhook className="w-5 h-5" />
               </div>
               <h2 className="text-xl sm:text-2xl font-extrabold text-[#2E475D]">
-                Connects With the Tools You Already Use
+                API &amp; Webhook Connectivity, Plus Planned Native Connectors
               </h2>
               <p className="text-sm sm:text-base text-[#516F90] leading-relaxed">
-                Sync contacts, storefront events, and payment triggers cleanly
-                via REST APIs, webhooks, and native connectors—so your Email
-                and WhatsApp lists stay accurate in real time.
+                Connect your storefront, payment, or CRM events today using
+                REST APIs and webhooks so Email and WhatsApp lists stay in sync.
+                Dedicated native connectors are on our planned roadmap.
               </p>
-              <div className="flex flex-wrap gap-2 pt-1">
-                {[
-                  "Shopify",
-                  "WooCommerce",
-                  "Zoho CRM",
-                  "Razorpay",
-                  "LeadSquared",
-                  "REST API & Webhooks",
-                ].map((tool) => (
-                  <span
-                    key={tool}
-                    className="px-3 py-1 rounded-full bg-white border border-[#EAF0F4] text-xs font-semibold text-[#2E475D]"
-                  >
-                    {tool}
+              <div className="space-y-2.5 pt-1">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#00BDA5]">
+                    Available:
                   </span>
-                ))}
+                  <span className="px-3 py-1 rounded-full bg-white border border-[#EAF0F4] text-xs font-semibold text-[#2E475D]">
+                    REST API &amp; Webhooks
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#516F90]">
+                    Planned Native:
+                  </span>
+                  {[
+                    "Shopify",
+                    "WooCommerce",
+                    "Zoho CRM",
+                    "Razorpay",
+                    "LeadSquared",
+                  ].map((tool) => (
+                    <span
+                      key={tool}
+                      className="px-3 py-1 rounded-full bg-white border border-[#EAF0F4] text-xs font-medium text-[#516F90]"
+                    >
+                      {tool}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
 

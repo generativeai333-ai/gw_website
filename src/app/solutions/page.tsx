@@ -25,8 +25,9 @@ export const metadata: Metadata = {
 const SOLUTIONS = [
   {
     icon: ShoppingBag,
+    badge: "Primary Focus",
     title: "E-commerce & D2C",
-    desc: "Recover abandoned carts, confirm orders, and boost repeat purchases with connected Email + WhatsApp flows.",
+    desc: "Run abandoned cart follow-ups, product launches, order updates, repeat purchase campaigns, and customer re-engagement with connected Email + WhatsApp flows.",
     href: "/solutions/ecommerce",
   },
   {
@@ -76,11 +77,20 @@ export default function SolutionsPage() {
                 <Link
                   key={sol.title}
                   href={sol.href}
-                  className="group rounded-2xl border border-[#EAF0F4] bg-white p-7 hover:border-[#FF7A59]/50 transition-colors flex flex-col justify-between space-y-5"
+                  className={`group rounded-2xl border bg-white p-7 hover:border-[#FF7A59]/50 transition-colors flex flex-col justify-between space-y-5 ${
+                    sol.badge ? "border-[#FF7A59]/40" : "border-[#EAF0F4]"
+                  }`}
                 >
                   <div className="space-y-3">
-                    <div className="w-11 h-11 rounded-xl bg-[#FCECE7] text-[#FF7A59] flex items-center justify-center">
-                      <Icon className="w-5 h-5" />
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="w-11 h-11 rounded-xl bg-[#FCECE7] text-[#FF7A59] flex items-center justify-center">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      {sol.badge && (
+                        <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#FCECE7] text-[#FF7A59]">
+                          {sol.badge}
+                        </span>
+                      )}
                     </div>
                     <h2 className="text-xl font-bold text-[#2E475D] group-hover:text-[#FF7A59] transition-colors">
                       {sol.title}

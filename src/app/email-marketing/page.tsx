@@ -39,7 +39,7 @@ const EMAIL_FAQS = [
   {
     question: "Can I connect email engagement to WhatsApp follow-ups?",
     answer:
-      "Yes. Because Email and WhatsApp share one contact profile, you can trigger a WhatsApp follow-up if an opted-in contact does not open a time-sensitive email.",
+      "Yes. Because Email and WhatsApp share one customer profile, you can trigger relevant WhatsApp follow-ups using configurable customer engagement signals and automation rules—such as email link clicks, customer replies, campaign engagement, journey status, and opt-in consent.",
   },
 ];
 

@@ -39,10 +39,10 @@ export default function PricingPage() {
   return (
     <>
       <PageHero
-        badge="Proposed Pricing Structure"
+        badge="Indicative Pricing Structure"
         title="Transparent Pricing That"
         highlight="Scales With Your Growth."
-        description="Start free with Email and AI tools, then unlock official WhatsApp Business Platform campaigns and visual cross-channel automation without enterprise paywalls."
+        description="Start on our Free tier to explore Email and AI tools. Commercial paid plans below are indicative as we roll out full billing, with Meta WhatsApp usage charges always billed separately."
         primaryCta={{ label: "Start Free", href: "https://app.growwhats.com/signup" }}
         secondaryCta={{ label: "Contact Sales", href: "/contact" }}
       />
